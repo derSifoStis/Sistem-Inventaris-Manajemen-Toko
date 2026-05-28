@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Sistem Manajemen Inventaris Toko",
+  "description": "Sistem Manajemen Inventaris Toko berbasis web modern dengan visualisasi struktur data lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
