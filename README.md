@@ -2,7 +2,7 @@
 
 Selamat datang di repository professional **Sistem Manajemen Inventaris Toko**, sebuah hasil upgrade menyeluruh dari proyek struktur data akademik berbasis Python CLI (Console) menjadi sistem aplikasi web full-stack yang modern, cepat, dan responsif.
 
-## 🌟 Fitur Utama Portfolio
+## 🌟 Fitur Utama
 
 Aplikasi web ini menghadirkan perpaduan visualisasi teoritis struktur data dengan kebutuhan nyata operasional toko:
 
